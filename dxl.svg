@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   id="Vrstva_1"
+   data-name="Vrstva 1"
+   viewBox="0 0 136.27999 413.86008"
+   version="1.1"
+   sodipodi:docname="dxl2.svg"
+   inkscape:version="1.4.2 (ebf0e94, 2025-05-08)"
+   width="136.28"
+   height="413.86008"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview3"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.4349297"
+     inkscape:cx="23.346091"
+     inkscape:cy="170.39162"
+     inkscape:window-width="2560"
+     inkscape:window-height="1377"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="Vrstva_1" />
+  <defs
+     id="defs1">
+    <style
+       id="style1">.cls-1{fill:#1d1d1b;}</style>
+  </defs>
+  <path
+     class="cls-1"
+     d="m 0.21000002,351.59008 v 51.82 A 10.45,10.45 0 0 0 10.66,413.86008 h 115 a 10.45,10.45 0 0 0 10.45,-10.45 v -52.95 a 67.93,67.93 0 0 0 -66.56,-67.91 c -38.26,-0.77 -69.33999998,30.8 -69.33999998,69.04 z"
+     id="path1" />
+  <path
+     class="cls-1"
+     d="m 66.55,10.460077 v 25.42 a 5.23,5.23 0 0 1 -5.23,5.23 H 10.66 a 10.45,10.45 0 0 0 -10.44999998,10.45 V 111.87008 A 10.45,10.45 0 0 0 10.66,122.32008 h 115 a 10.45,10.45 0 0 0 10.45,-10.45 V 10.460077 A 10.45,10.45 0 0 0 125.62,7.6573902e-5 H 77.01 A 10.45,10.45 0 0 0 66.55,10.460077 Z"
+     id="path2" />
+  <path
+     class="cls-1"
+     d="M 16.64,144.82008 A 10.45,10.45 0 0 0 1.6873997e-8,153.24008 v 115.07 A 10.46,10.46 0 0 0 16.64,276.74008 l 48.41,-35.52 a 5.22,5.22 0 0 1 6.18,0 l 48.42,35.52 a 10.45,10.45 0 0 0 16.63,-8.43 v -115.07 a 10.45,10.45 0 0 0 -16.63,-8.42 l -48.42,35.52 a 5.25,5.25 0 0 1 -6.18,0 z"
+     id="path3" />
+</svg>
